@@ -3,7 +3,7 @@
 A browser-based supply planning prototype that converts inventory, open purchase orders and open demand into a 28-day component shortage tracking view.
 
 **Project owner:** Yu-Hao Tien  
-**Status:** Portfolio / beta prototype. Not validated for production planning.  
+**Status:** Portfolio / beta prototype.  
 **Live Demo preview:** https://calvintien1998.github.io/server-supply-risk-tracker/ 
 
 ## Problem and intended users
