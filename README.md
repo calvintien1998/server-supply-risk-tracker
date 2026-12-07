@@ -4,7 +4,7 @@ A browser-based supply planning prototype that converts inventory, open purchase
 
 **Project owner:** Yu-Hao Tien  
 **Status:** Portfolio / beta prototype. Not validated for production planning.  
-**Live preview:** https://calvintien1998.github.io/server-supply-risk-tracker/ — currently private; access may be restricted.
+**Live Demo preview:** https://calvintien1998.github.io/server-supply-risk-tracker/ 
 
 ## Problem and intended users
 
