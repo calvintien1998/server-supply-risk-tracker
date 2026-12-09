@@ -1,4 +1,4 @@
-# Material Radar — Server Component Supply Tracking
+# Material Radar: Predictive Supply Chain Risk Intelligence System for High-Performance Computing Infrastructure 
 
 A browser-based supply planning prototype that converts inventory, open purchase orders and open demand into a 28-day component shortage tracking view.
 
